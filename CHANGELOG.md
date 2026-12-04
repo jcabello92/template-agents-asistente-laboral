@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+Sin cambios pendientes.
+
+## 1.0.0
+
 - Renombrado el esqueleto `005-proyecto-inicial/` a `005-miembro-inicial/` y la ruta
   instalada `agents/proyecto/` a `agents/miembro/` en las instrucciones activas.
 - Aclarada la continuidad del trabajo del miembro entre sesiones, agentes y años.
