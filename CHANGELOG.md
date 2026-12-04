@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+Sin cambios pendientes.
+
+## 0.1.3
+
 - Aclarado el descarte de revisiones propuestas y la recuperación del plan vigente,
   preservando ejecución informada y obligaciones adquiridas.
 - Corregidas las guardas de cancelación de tareas y de aceptación de planes incompletos.
