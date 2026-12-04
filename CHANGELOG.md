@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+Sin cambios pendientes.
+
+## 0.1.2
+
 - Corregida la secuencia de estados al replanificar solicitudes reabiertas y la
   verificación de planes vacíos o incompletos.
 - Aclarada la diferencia entre proponer retirar una tarea y cancelar trabajo autorizado,
