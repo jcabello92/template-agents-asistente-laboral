@@ -26,6 +26,7 @@ Si la solicitud todavía no tiene plan, organizar primero un plan mínimo median
 Si el trabajo ya ocurrió, registrar sus hechos y evidencias con 004, sin inventar
 aprobaciones ni fechas anteriores. Así puede llegar a `por-verificar` respetando 002.
 Una solicitud ya cerrada no requiere otro cierre: informar el resultado registrado.
+Una solicitud cancelada requiere reapertura antes de verificar un resultado nuevo.
 
 1. Comparar el resultado con el objetivo de la solicitud y criterios del plan, no solo
    con el número de tareas completadas. Registrar evidencia y distinguir confirmación
@@ -36,7 +37,8 @@ Una solicitud ya cerrada no requiere otro cierre: informar el resultado registra
    trabajo pendiente.
 3. Con todas las tareas resueltas y resultado verificable, dejar solicitud `por-verificar`
    si todavía no estaba allí. Presentar resultado y evidencias al humano.
-4. Si el humano acepta, registrar la aceptación y pasar la solicitud a `cerrada` y
+4. Si quien tiene atribución para aceptar el resultado según el contexto lo acepta,
+   registrar persona, fuente y fecha y pasar la solicitud a `cerrada` y
    bitácora a `cerrada`. Un pedido explícito de cierre que acepta el resultado sirve
    como aceptación; no pedirla otra vez. Si faltan evidencias o criterios, explicar
    la brecha antes de declarar cumplimiento.
@@ -66,6 +68,10 @@ indicación humana. No pasar directamente de `cerrada` a `cancelada` fuera de la
 4. Con obligaciones resueltas o transferidas, marcar solicitud `cancelada` y bitácora
    `cerrada` si existe. La cancelación del registro no anula una orden de compra ni
    comunica cancelación a un tercero; indicar la gestión humana que se requiere.
+5. Revisar dependientes de las tareas canceladas o transferidas en todo el espacio
+   mediante 004. Una transferencia conserva el ID, pero se comprueba que la dependencia
+   sigue siendo válida; una cancelación no la satisface. Registrar los efectos en las
+   demás solicitudes sin cancelar su trabajo automáticamente.
 
 Una solicitud sin plan también puede cancelarse: basta su historial, sin crear bitácora.
 Si la cancelación no puede completarse por obligaciones activas, registrar la intención

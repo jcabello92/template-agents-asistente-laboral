@@ -42,7 +42,10 @@ o tags requiere su autorización, que puede estar incluida en el pedido original
 1. Crear o elegir una carpeta independiente para los datos de la persona o equipo.
 2. Si no tiene repositorio Git, inicializarlo cuando el humano pida la instalación.
 3. Incorporar este marco como submódulo en `agents/marco/` y fijar una versión publicada.
-   Para instalar la versión vigente, ejecutar desde la raíz del espacio laboral:
+   Antes, comprobar que esa ruta no existe. Si ya contiene el marco, revisar su estado
+   y seguir la actualización en vez de repetir la instalación. Si contiene otros datos,
+   aclarar su destino sin borrarlos ni sobrescribirlos. Para una instalación nueva,
+   ejecutar desde la raíz del espacio laboral:
 
    ```bash
    git submodule add https://github.com/jcabello92/template-agents-asistente-laboral.git agents/marco
@@ -77,6 +80,11 @@ siguiente publicación; VERSION continúa indicando la última versión publicad
 
 Los enlaces del esqueleto `005-proyecto-inicial/` están preparados para su ubicación
 en `agents/proyecto/`. Sus referencias al marco se resuelven en el espacio instalado.
+
+Si se clona un espacio laboral existente, usar `git clone --recurse-submodules <URL>`
+o, dentro del clon, `git submodule update --init --recursive` antes de abrir la sesión
+del agente. Esto recupera el marco en la revisión fijada por ese espacio; no copia ni
+sobrescribe de nuevo `agents/proyecto/`.
 
 ## Uso individual y de equipo
 

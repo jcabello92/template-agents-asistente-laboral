@@ -2,7 +2,17 @@
 
 ## Sin publicar
 
-Sin cambios pendientes.
+- Corregida la secuencia de estados al replanificar solicitudes reabiertas y la
+  verificación de planes vacíos o incompletos.
+- Aclarada la diferencia entre proponer retirar una tarea y cancelar trabajo autorizado,
+  conservando definiciones anteriores y obligaciones vigentes.
+- Alineadas las fuentes de confirmación de cumplimiento y aceptación del cierre.
+- Aclarada la revisión de dependencias entre solicitudes y la fuente de las decisiones.
+- Instalación repetida y recuperación de submódulos documentadas sin sobrescribir datos.
+
+Al actualizar: no se modifican campos personales ni se renombra ningún registro.
+Al replanificar, conservar en el historial la definición anterior de las tareas que
+cambien; revisar dependientes de otras solicitudes si se cancela o reabre un requisito.
 
 ## 0.1.1
 

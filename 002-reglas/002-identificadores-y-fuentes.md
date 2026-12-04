@@ -15,12 +15,15 @@ version: 1.0
   ni renombrar registros existentes. En trabajo compartido, releer antes de crear y
   resolver una colisión de ID antes de guardar.
 - Bitácoras: `<YYYYMMDD-HHmmss>-<tema>.md`, timestamp UTC real y único; si ya existe,
-  obtener otro timestamp. Su ID coincide con ese timestamp.
+  obtener otro timestamp. Comprobar el prefijo en todas las bitácoras, aunque el tema
+  sea distinto, para no repetir IDs. Su ID coincide con ese timestamp.
 - Solicitud: fuente de objetivo, alcance, prioridad acordada y plazo comprometido.
 - Tarea: fuente única de estado, responsable, dependencias, fechas y avance de esa tarea.
   Su plazo corresponde a esa acción; no reemplaza el compromiso global de la solicitud.
 - Bitácora: fuente del plan, sus revisiones, decisiones de planificación y punto de retoma.
   Enlaza tareas; no mantiene otra lista de estados que pueda quedar desactualizada.
+- Las decisiones con documento propio tienen allí su resolución e historial; la bitácora
+  las enlaza, sin mantener otra resolución editable que pueda contradecirlas.
 - Un ID de tarea se referencia como `tarea-003` y el de solicitud como `solicitud-001`,
   acompañado de un enlace al documento cuando se guarda en otro archivo.
 - Al cambiar registros relacionados, releerlos primero y actualizar sus enlaces y

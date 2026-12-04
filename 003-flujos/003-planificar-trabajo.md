@@ -19,6 +19,7 @@ Leer solicitud, contexto, decisiones pertinentes y tareas existentes. Crear o ac
 una [bitácora](../001-plantillas/XXX-bitacora.md) en `proyecto/004-bitacoras/` y
 [tareas](../001-plantillas/XXX-tarea.md) en `proyecto/005-tareas/`.
 Mantener una bitácora por solicitud; replanificar en ella conservando revisiones.
+Una solicitud `cerrada` o `cancelada` se reabre mediante 006 antes de modificar su plan.
 
 ## Estados y controles
 
@@ -34,13 +35,20 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
 1. Comprobar que hay objetivo y restricciones suficientes. Si falta información esencial,
    dejar la solicitud `por-aclarar`. Si se puede obtener mediante una acción concreta,
    incluirla como tarea y condicionar las tareas posteriores a su resultado.
+   Si aún no tiene plan y está `pendiente` o `por-aclarar`, completar la revisión de
+   002 y pasar a `lista-para-planificar` antes de crear el plan; no saltar esa transición.
 2. Buscar bitácora y tareas existentes antes de crear. En replanificación, conservar IDs,
    avances, historial, criterios y evidencias de revisiones anteriores; registrar motivo
    y nueva revisión del plan. Cada tarea indica la revisión que la define o modifica;
-   una tarea sin cambios conserva su revisión aplicable.
+   una tarea sin cambios conserva su revisión aplicable. Antes de modificar la definición
+   de una tarea, conservar en su historial los valores anteriores de acción, criterio,
+   responsable, dependencias y fechas que cambien, además de la revisión anterior.
 3. Desglosar por resultados verificables. Cada tarea especifica `clase` (`accion`, `compra`,
    `externo`, `aprobacion`), responsable, dependencias, criterio de término, insumos,
    fecha objetivo y condición de seguimiento cuando proceda.
+   Un plan completo tiene al menos una tarea y cubre todo el resultado solicitado.
+   Si solo falta comprobar un trabajo ya realizado, esa comprobación puede ser la tarea;
+   no inventar una ejecución previa para llenar el plan.
 4. Separar definición de especificaciones, autorización, compra, recepción y verificación
    si son pasos distintos. En encargos externos, incluir preparación del pedido,
    envío por el humano, seguimiento y recepción del entregable cuando corresponda.
@@ -52,7 +60,9 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
    solicitudes con 005 cuando compitan por recursos o fechas.
 7. Registrar en la bitácora criterios de aceptación, enlaces a tareas y decisiones del
    plan. Enlazar bitácora y tareas con su solicitud en ambos sentidos. Dejar plan
-   `propuesta` y solicitud `planificada` si es la primera planificación. En revisión,
+   `propuesta` y solicitud `planificada` si es la primera planificación o si viene de
+   `lista-para-planificar` tras una reapertura. Registrar esa transición antes de
+   recalcular el resumen operativo, para respetar la tabla 002. En revisión,
    recalcular la situación real de la solicitud según 004 y señalar que el plan revisado
    está pendiente de aceptación. Si venía de `por-aclarar`, resolver primero las preguntas
    esenciales; no conservar ese estado cuando ya desapareció la causa.
@@ -64,11 +74,15 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
 
 ## Excepciones y retoma
 
-- Si una tarea dejó de ser necesaria, cancelarla con motivo y revisar sus dependientes.
+- Si se propone retirar una tarea, documentarlo en la revisión sin marcarla cancelada
+  por iniciativa del agente. Cancelarla con motivo al aceptar el humano esa retirada,
+  expresamente o al aceptar el plan que la identifica; revisar antes compromisos vigentes
+  y dependientes según 006. Una propuesta no elimina una obligación ya adquirida.
 - Si cambia un compromiso, pedir la decisión pertinente; no ajustar fechas silenciosamente.
 - Si el plan se interrumpe, el punto de retoma indica tareas ya creadas y enlaces faltantes.
   Reconciliar antes de crear nuevos registros.
-- Reabrir una solicitud cerrada usa 006 antes de planificar trabajo adicional.
+- Si la revisión se interrumpe o queda sin aceptar, identificar los cambios propuestos
+  y las definiciones anteriores conservadas; no presentar las propuestas como hechos.
 - Una revisión propuesta no borra una aceptación anterior: conservar qué revisión fue
   aceptada. No recomendar ejecutar tareas nuevas o modificadas hasta aceptar esa revisión;
   las tareas sin cambios de la revisión ya aceptada pueden continuar si siguen habilitadas.

@@ -13,7 +13,8 @@ version: 1.0
   Separar preparar, aprobar, enviar, recibir y verificar cuando tengan resultados distintos.
 - Respetar los límites de decisión y autorizaciones del contexto. No exigir una aprobación
   adicional para la simple actualización de archivos que el humano solicitó.
-- Una tarea solo se completa con evidencia o confirmación explícita del responsable;
+- Una tarea solo se completa con evidencia del criterio cumplido o confirmación explícita
+  del responsable o de quien tenga atribución para aceptar el resultado;
   indicar si el cumplimiento fue reportado o comprobado. Una solicitud se cierra según
   el flujo 006, sin confundir tareas completadas con resultado aceptado.
 - Esperar un material se registra como `en-espera`, con responsable del seguimiento,

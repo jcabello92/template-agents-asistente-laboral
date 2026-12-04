@@ -50,7 +50,7 @@ Este archivo es la fuente única del estado de la tarea. -->
 ## Avance y evidencia
 
 - Último avance: <hecho confirmado o Sin avances>
-- Evidencia: <enlace o confirmación explícita de persona con fecha; o Pendiente>
+- Evidencia: <enlace o confirmación del responsable o aceptante autorizado con fecha; o Pendiente>
 - Tipo de evidencia: <reportado|comprobado|pendiente>
 - Siguiente acción: <acción concreta>
 
@@ -59,3 +59,7 @@ Este archivo es la fuente única del estado de la tarea. -->
 | Registro (ISO 8601) | Fecha del evento si se conoce | Cambio anterior → nuevo | Motivo, fuente y evidencia |
 |---|---|---|---|
 | <fecha real> | <fecha o Sin informar> | <cambio> | <fuente> |
+
+<!-- Al replanificar, conservar los valores anteriores de la definición que cambien,
+su revisión y el motivo. Marcar qué cambios son propuestas pendientes de aceptación.
+Los hechos de ejecución y evidencias se conservan aunque cambie la definición. -->
