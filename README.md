@@ -17,10 +17,12 @@ se guardan en otro repositorio: el **espacio laboral** de una persona o equipo.
 
 ## Repositorio independiente
 
-Esta carpeta es un repositorio Git propio. El remoto está pendiente de definición;
-no se reutiliza el remoto de desarrollo. Una vez definida su URL, se puede asociar
-con `git remote add origin <URL>` desde la raíz de este marco. Publicar requiere
-que el humano lo solicite. No hay una URL oficial ni una versión publicada todavía.
+Esta carpeta es un repositorio Git propio, independiente del marco de desarrollo.
+El repositorio oficial es
+[template-agents-asistente-laboral](https://github.com/jcabello92/template-agents-asistente-laboral).
+La versión inicial es `0.1.0`, identificada por el tag anotado `v0.1.0`.
+Las versiones posteriores se publican por indicación del humano siguiendo la regla
+de commits y versionado.
 
 ## Commits y publicaciones
 
@@ -38,8 +40,16 @@ o tags requiere su autorización, que puede estar incluida en el pedido original
 
 1. Crear o elegir una carpeta independiente para los datos de la persona o equipo.
 2. Si no tiene repositorio Git, inicializarlo cuando el humano pida la instalación.
-3. Incorporar este marco en `agents/marco/`: mediante un submódulo cuando tenga
-   remoto, o mediante una copia local mientras se valida la primera versión.
+3. Incorporar este marco como submódulo en `agents/marco/` y fijar una versión publicada.
+   Para instalar la versión inicial, ejecutar desde la raíz del espacio laboral:
+
+   ```bash
+   git submodule add https://github.com/jcabello92/template-agents-asistente-laboral.git agents/marco
+   git -C agents/marco checkout v0.1.0
+   ```
+
+   También se puede usar una copia local del marco para evaluarlo, conservando la
+   separación entre marco compartido y datos particulares.
 4. Copiar `agents/marco/005-proyecto-inicial/` a `agents/proyecto/`, solo si esta
    última no existe. Nunca sobrescribir datos propios durante una actualización.
 5. Crear `AGENTS.md` en la raíz del espacio con el texto:

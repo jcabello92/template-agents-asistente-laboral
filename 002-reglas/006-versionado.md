@@ -81,8 +81,8 @@ mayor impacto desde la publicación anterior:
 
 Mantener los cambios posteriores a la última publicación en una sección `Sin publicar`
 del CHANGELOG. Los cambios incompatibles incluyen instrucciones de migración.
-Para la primera publicación, usar la versión inicial acordada; `0.1.0` es la propuesta
-actual y todavía no representa una versión publicada.
+La primera versión del marco es `0.1.0`. Para versiones posteriores, aplicar la tabla
+sobre los commits incluidos desde el último tag publicado.
 
 El espacio laboral normalmente no publica versiones. Si lo hace, usa el mismo criterio;
 sus avances ordinarios `docs` y mantenimientos `chore` incrementan solo PARCHE.
