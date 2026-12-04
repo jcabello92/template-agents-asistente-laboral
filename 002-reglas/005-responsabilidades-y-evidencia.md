@@ -17,7 +17,9 @@ version: 1.0
   indicar si el cumplimiento fue reportado o comprobado. Una solicitud se cierra según
   el flujo 006, sin confundir tareas completadas con resultado aceptado.
 - Esperar un material se registra como `en-espera`, con responsable del seguimiento,
-  fecha y condición de salida. Una imposibilidad que requiere resolución es `bloqueada`.
+  fecha y condición de salida. Si falta esa fecha, registrar `Por definir` y señalar
+  el dato pendiente; no inventar un seguimiento. Una imposibilidad que requiere
+  resolución es `bloqueada`.
 - Revisar otras tareas ejecutables antes de declarar bloqueada toda la solicitud.
 - Registrar datos laborales necesarios; no guardar contraseñas ni claves en los documentos.
   Los datos personales y pendientes de cada persona pertenecen a su espacio, no al marco.

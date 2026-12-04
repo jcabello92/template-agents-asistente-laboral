@@ -2,7 +2,19 @@
 
 ## Sin publicar
 
-Sin cambios pendientes.
+- Corregidas las excepciones de nombres para plantillas y extensiones y la interpretación
+  de rutas entre el repositorio del marco y un espacio instalado.
+- Alineados estados de solicitudes, tareas y aceptación de revisiones del plan;
+  las actualizaciones previas al plan no requieren crear registros ficticios.
+- Aclaradas la conservación de revisiones y evidencias, la gestión de decisiones,
+  y la cancelación o transferencia de tareas con obligaciones vigentes.
+- Aclarado el uso de zona horaria y seguimiento pendiente, sin asumir datos personales.
+- Contexto particular opcional durante la instalación y conservado `Por definir`.
+
+Al actualizar: conservar los datos de `proyecto/`. En tareas existentes, indicar la
+revisión aplicable cuando se revise su plan; conservar aceptaciones y evidencias previas.
+Las columnas de condición del contexto se pueden completar al revisar cada documento.
+No cambian los nombres, IDs ni estados válidos de los registros; se aclaran transiciones.
 
 ## 0.1.0
 

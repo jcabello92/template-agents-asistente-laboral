@@ -21,12 +21,15 @@ Los estados válidos se definen en 002 y 004.
 
 ## Pasos
 
-1. Obtener fecha actual y zona horaria. Confirmar disponibilidad solo si hace falta para
+1. Obtener fecha actual y consultar la zona horaria del contexto. Si sigue `Por definir`,
+   se pueden listar pendientes, pero preguntar antes de clasificarlos como «hoy» o
+   vencidos según fecha local. Confirmar disponibilidad solo si hace falta para
    armar un plan horario; sin ella, proponer un orden sin inventar capacidad.
 2. Identificar vencidos, próximos compromisos, acciones ejecutables, esperas, bloqueos,
    seguimientos vencidos o sin fecha, planes pendientes de aceptar y solicitudes sin plan.
 3. Revisar dependencias y condiciones del contexto antes de recomendar ejecución.
-   En planes propuestos, recomendar primero su revisión, no asumir su aceptación.
+   En planes propuestos, recomendar revisar las tareas nuevas o modificadas antes de
+   ejecutarlas; las tareas sin cambios de una revisión aceptada pueden continuar.
 4. Comparar impacto y urgencia entre todas las solicitudes, incluyendo compras y encargos
    que convenga iniciar temprano por sus tiempos conocidos. Explicar conflictos y
    proponer al humano la decisión cuando dos compromisos no se puedan cumplir.

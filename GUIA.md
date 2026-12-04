@@ -9,6 +9,9 @@ en `agents/proyecto/`, por lo que otra sesión puede retomar el trabajo.
 > autorizaciones y personas con quienes coordino.
 
 Puedes hacerlo por partes. Lo desconocido queda como pendiente de confirmar.
+Puedes dejar esta configuración para más adelante: el marco compartido no contiene tus
+funciones. Se completan en `agents/proyecto/001-contexto/` y el agente pregunta solo por
+los datos que necesite para el pedido concreto.
 
 ## Ingresar una solicitud
 
@@ -25,11 +28,13 @@ El agente busca duplicados, registra lo conocido y pregunta lo necesario. Puedes
 Recibirás tareas con responsable, dependencias y resultado comprobable. Las compras
 con especificaciones o cantidades desconocidas tendrán una tarea previa para definirlas.
 Un plan propuesto no equivale a autorización de gasto ni a una compra realizada.
+Puedes aceptar el plan para habilitar sus acciones. Esto no marca ninguna tarea como
+iniciada. Al replanificar se conservan las revisiones y aceptaciones anteriores.
 
 ## Actualizar tareas
 
 > En la tarea 003, el proveedor confirmó entrega para el martes 15. Registra que
-> seguimos esperando el material y programa el próximo seguimiento para el lunes 14.
+> seguimos esperando el material y anota el próximo seguimiento para el lunes 14.
 
 El agente aclarará mes, año o zona horaria si son ambiguos. El seguimiento queda anotado;
 no habrá una notificación automática sin una integración configurada.
@@ -40,6 +45,8 @@ no habrá una notificación automática sin una integración configurada.
 
 Se actualizan las tareas afectadas, el historial y el punto de retoma. Una espera en una
 tarea no bloquea automáticamente todo el trabajo.
+Si la solicitud aún no tiene plan, la actualización se guarda en ella, sin crear tareas
+ficticias. Puedes informar también una autorización o decisión, indicando quién resolvió.
 
 ## Organizar el día
 
@@ -57,4 +64,5 @@ acciones ejecutables, seguimientos y decisiones que necesitas resolver.
 > Cancela la solicitud 001 por [...].
 
 Una cancelación conserva el registro y señala compras o compromisos que aún requieren
-gestión humana. La reapertura también deja constancia del motivo.
+gestión humana. La solicitud seguirá abierta si quedan obligaciones activas sin resolver
+o transferir a otra solicitud del mismo espacio. La reapertura deja constancia del motivo.

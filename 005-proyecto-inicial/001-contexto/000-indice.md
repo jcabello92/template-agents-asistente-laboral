@@ -5,8 +5,9 @@ nombre: contexto
 
 # Contexto laboral
 
-Este esqueleto se copia a `agents/proyecto/` al instalar el marco. Completar allí con
-el flujo 001. Ningún dato particular de una persona debe guardarse en esta plantilla.
+Este esqueleto se copia a `proyecto/` al instalar el marco. Completar la copia con
+el flujo 001. Ningún dato particular de una persona debe guardarse en el repositorio
+de la plantilla; los campos pueden permanecer `Por definir` hasta que se necesiten.
 
 | Documento | Contenido |
 |---|---|

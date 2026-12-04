@@ -23,8 +23,10 @@ Mantiene el avance y ayuda a elegir próximas acciones. Participa en
 
 ## Lee y escribe
 
-Lee contexto, solicitudes abiertas, planes y tareas. En 004 actualiza tareas, resumen
-operativo de solicitud, historial y punto de retoma. En 005 consulta sin mutar registros,
+Lee contexto, solicitudes abiertas, planes, tareas y decisiones relacionadas. En 004
+actualiza tareas, resoluciones de decisiones informadas por quien tiene atribución,
+resumen operativo de solicitud, historial y siguiente paso; el punto de retoma de la
+bitácora se actualiza si existe. En 005 consulta sin mutar registros,
 salvo pedido expreso que active otro flujo.
 
 ## Calidad y consultas

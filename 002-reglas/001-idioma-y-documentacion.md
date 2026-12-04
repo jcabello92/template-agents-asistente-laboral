@@ -16,4 +16,6 @@ version: 1.0
 - Una consulta no crea registros salvo que el humano lo pida. Un pedido de registrar
   o actualizar permite guardar directamente lo conocido; preguntar por ambigüedades
   que cambien el sentido, sin exigir confirmar otra vez lo ya indicado.
-- Mantener historial y punto de retoma al registrar cada avance relevante.
+- Mantener historial al registrar cada avance relevante. Antes de que haya plan, el
+  punto de retoma es el siguiente paso de la solicitud; después se detalla en la bitácora
+  y se mantiene alineado con el siguiente paso de la solicitud.

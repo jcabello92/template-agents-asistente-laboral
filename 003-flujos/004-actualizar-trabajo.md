@@ -10,15 +10,18 @@ version: 1.0
 ## Propósito y disparador
 
 Se usa cuando el humano informa ejecución, esperas, bloqueos, respuestas externas,
-correcciones, nuevas fechas o cambios de alcance. Perfil:
+correcciones, nuevas fechas, decisiones o cambios de alcance. Perfil:
 [coordinador](../004-perfiles/003-coordinador.md). Actualiza registros existentes;
 no interpreta el avance informado como autorización de otras acciones.
 
 ## Entradas y registros
 
-Leer mensaje, tarea, solicitud, bitácora y dependientes afectados. Actualizar cada
+Leer mensaje, solicitud y, cuando existan, tarea, bitácora, decisiones y dependientes
+afectados. Actualizar cada
 fuente de verdad según la regla 002. Para un cambio de alcance o tareas nuevas que
 alteren el plan, registrar el hecho y pasar a [003](003-planificar-trabajo.md).
+Si todavía no hay plan, actualizar solo la solicitud y su siguiente paso; no crear
+una tarea o bitácora ficticia para guardar una respuesta o cambiar una prioridad.
 
 ## Estados de tarea — fuente de verdad
 
@@ -38,31 +41,64 @@ el nuevo, la fuente y el motivo. No eliminar el historial.
 
 1. Identificar el registro exacto. Si hay varios posibles o una fecha ambigua, aclarar
    antes de actualizar ese dato. Registrar por separado lo que sí es inequívoco.
+   Antes de modificar una tarea de una solicitud cerrada o cancelada, usar 006 para
+   reabrir la solicitud. Una corrección documental de un error, sin trabajo nuevo,
+   puede registrarse conservando el estado final, su evidencia y el motivo de corrección.
 2. Anotar hecho, fuente, fecha del evento si se conoce y fecha de registro. No usar la
    fecha del relato como fecha de ejecución si el humano indicó otra.
 3. Aplicar la transición válida y actualizar avance, evidencia, fechas o condición de
    salida. `completada` exige criterio cumplido o confirmación humana explícita;
    `en-espera` y `bloqueada` exigen motivo y responsable de seguimiento. Si falta fecha
    de seguimiento, dejarla pendiente de definir y señalarlo al humano.
-4. Al aceptar un plan propuesto, registrar su aceptación. Las tareas siguen pendientes
-   hasta informar ejecución. Si se reportó un avance real antes de aceptar el plan,
+4. Al aceptar un plan propuesto, registrar su aceptación. Las tareas conservan su estado:
+   la aceptación no inicia una pendiente ni libera un bloqueo. Si se reportó un avance
+   real antes de aceptar el plan,
    registrar el hecho sin inventar una aprobación y señalar la revisión pendiente.
+   Si se informa una resolución de decisión, verificar quién decide según contexto,
+   actualizar su documento y su historial conforme a la plantilla de decisión y revisar
+   tareas afectadas. Aceptar una decisión no completa por sí mismo la ejecución asociada.
 5. Revisar dependencias: liberar una tarea bloqueada solo si todos sus prerrequisitos
-   están completos y no hay otro impedimento. Dejarla `pendiente`, sin afirmar inicio.
+   están completos y no hay otro impedimento. Si nunca se inició, dejarla `pendiente`;
+   si hay ejecución o una espera ya informadas que continúan, reflejar ese hecho sin
+   inventar un reinicio. Conservar el historial y la evidencia de inicio anteriores.
    Si se reabre un prerrequisito, revisar impacto en dependientes, incluso completados;
-   no invalidar evidencia anterior automáticamente.
-6. Actualizar la solicitud según su situación real: con trabajo iniciado o acciones
-   ejecutables de plan aceptado, `en-curso`; si solo restan esperas, `en-espera`; si no
-   puede avanzar por impedimentos, `bloqueada`; con todas las tareas resueltas y sin
-   dudas sobre las canceladas, `por-verificar`. Un plan aún no aceptado y sin ejecución
-   conserva `planificada`. Usar los estados y transiciones de 002; en caso de cambio de
-   alcance pendiente de aclaración, `por-aclarar`. No cambiar una solicitud cerrada
-   o cancelada mediante este flujo: usar 006 para reabrirla.
-7. Registrar resumen del avance y actualizar punto de retoma de la bitácora con el
+   no invalidar evidencia anterior automáticamente. Si una tarea aún abierta no puede
+   continuar por ese requisito, registrar el bloqueo y conservar su avance previo.
+6. Recalcular el estado de la solicitud con los criterios del apartado siguiente y las
+   transiciones de 002. No confundir la aceptación del plan con el avance de una tarea.
+7. Registrar resumen del avance y actualizar el siguiente paso de la solicitud y,
+   si existe, el punto de retoma de la bitácora con el
    siguiente paso concreto y sus impedimentos. Registrar reconciliaciones pendientes
    si no se logró actualizar todos los archivos.
 8. Informar cambios guardados, tareas liberadas y siguiente acción. No cerrar la
    solicitud automáticamente: proponer [006](006-cerrar-solicitud.md).
+
+## Resumen operativo de la solicitud
+
+Aplicar estos criterios en orden para solicitudes abiertas:
+
+1. Si falta una aclaración esencial de alcance o resultado, `por-aclarar`, conservando
+   el plan y los avances existentes. Una duda no esencial no detiene las demás tareas.
+2. Sin plan, mantener el estado de revisión de 002; no usar estados de ejecución.
+   Si se informa trabajo ya realizado, registrar el hecho y pasar a 003 y 004 para
+   organizarlo y documentar las tareas, sin simular ejecución o aceptación previa.
+3. Con todas las tareas completadas o canceladas sin brechas de alcance, `por-verificar`.
+   Si todas se cancelaron y se abandonó el objetivo, corresponde cancelar con 006.
+   Si quedan brechas pese a que todas figuran resueltas, usar 003 para registrar el
+   trabajo faltante antes de recalcular; no dar el objetivo por logrado.
+4. Con una tarea `en-curso` o alguna acción ejecutable de una revisión aceptada, `en-curso`.
+   Las tareas nuevas o modificadas de una revisión propuesta no están habilitadas aún.
+5. Si solo restan esperas conocidas y tareas impedidas por esas esperas, `en-espera`.
+   Si además existe un impedimento independiente sin resolver y ninguna acción
+   habilitada, `bloqueada`; explicar también las esperas que siguen vigentes.
+6. Con tareas pendientes de aceptar la primera revisión y sin ejecución, esperas reales
+   ni impedimentos externos distintos de esa aceptación y sus dependencias, `planificada`.
+   Una propuesta pendiente no se trata por sí sola como un bloqueo.
+7. Si no hay acciones habilitadas y existe un impedimento no resuelto, `bloqueada`.
+   Si la revisión pendiente es la única condición para habilitar lo restante, `planificada`.
+
+Una dependencia cancelada no se considera cumplida: revisar o reemplazar ese requisito
+mediante 003. En solicitudes cerradas o canceladas, aplicar la guarda del paso 1.
 
 ## Excepciones y retoma
 

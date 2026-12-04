@@ -8,14 +8,14 @@ nombre: procedimientos
 
 ## Datos por configurar
 
-| Tema | Procedimiento vigente | Responsable o autorizador | Fuente |
-|---|---|---|---|
-| Recepción y asignación de solicitudes | Por definir | Por definir | Pendiente |
-| Compras, cotizaciones y límites de gasto | Por definir | Por definir | Pendiente |
-| Contratación y solicitudes a externos | Por definir | Por definir | Pendiente |
-| Compromisos de fecha y cambios de prioridad | Por definir | Por definir | Pendiente |
-| Entrega, verificación y aceptación | Por definir | Por definir | Pendiente |
-| Incidentes, urgencias y escalamiento | Por definir | Por definir | Pendiente |
+| Tema | Procedimiento vigente | Responsable o autorizador | Condición | Fuente y fecha |
+|---|---|---|---|---|
+| Recepción y asignación de solicitudes | Por definir | Por definir | por definir | Pendiente |
+| Compras, cotizaciones y límites de gasto | Por definir | Por definir | por definir | Pendiente |
+| Contratación y solicitudes a externos | Por definir | Por definir | por definir | Pendiente |
+| Compromisos de fecha y cambios de prioridad | Por definir | Por definir | por definir | Pendiente |
+| Entrega, verificación y aceptación | Por definir | Por definir | por definir | Pendiente |
+| Incidentes, urgencias y escalamiento | Por definir | Por definir | por definir | Pendiente |
 
 ## Preguntas pendientes
 

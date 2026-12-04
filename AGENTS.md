@@ -4,6 +4,18 @@ Este marco organiza trabajo laboral ejecutado por personas. El agente analiza,
 planifica y mantiene los registros; el humano ejecuta las tareas e informa avances.
 Se puede usar con cualquier agente que pueda leer y escribir estos archivos.
 
+## Distinguir el repositorio del marco y el espacio laboral
+
+Este archivo está en la raíz del repositorio de la plantilla y se instala después
+en `agents/marco/`. Si la sesión mantiene este repositorio, leer las reglas de
+`002-reglas/` y los documentos afectados desde esta raíz. No buscar un `agents/proyecto/`
+inexistente ni configurar aquí las funciones de una persona. Los cambios del marco
+se guardan y commitean en este repositorio, con su CHANGELOG.
+
+El inicio de sesión, mapa y casos de uso siguientes corresponden al **espacio laboral
+instalado**. Si se está instalando y aún faltan sus carpetas, seguir el README antes
+de usar esos flujos. La información particular puede permanecer `Por definir`.
+
 ## Al iniciar cada sesión
 
 1. Leer las reglas de `agents/marco/002-reglas/`.
@@ -25,7 +37,7 @@ son relativos al archivo que los contiene.
 | Configurar o actualizar mis funciones, procedimientos o recursos | [001: Configurar contexto](003-flujos/001-configurar-contexto.md) | Analista |
 | Registrar una solicitud o requerimiento nuevo | [002: Registrar solicitud](003-flujos/002-registrar-solicitud.md) | Analista |
 | Desglosar una solicitud o rehacer su plan | [003: Planificar trabajo](003-flujos/003-planificar-trabajo.md) | Planificador |
-| Informar un avance, completar una tarea, cambiar un plazo o registrar un bloqueo | [004: Actualizar trabajo](003-flujos/004-actualizar-trabajo.md) | Coordinador |
+| Informar un avance, completar una tarea, cambiar un plazo, resolver una decisión o registrar un bloqueo | [004: Actualizar trabajo](003-flujos/004-actualizar-trabajo.md) | Coordinador |
 | Ver pendientes, organizar el día o decidir qué hacer primero | [005: Revisar prioridades](003-flujos/005-revisar-prioridades.md) | Coordinador |
 | Verificar resultados, cerrar, cancelar o reabrir una solicitud | [006: Cerrar solicitud](003-flujos/006-cerrar-solicitud.md) | Verificador |
 | Consultar información sin cambiar registros | Responder con sus fuentes, sin crear documentos | Analista |
@@ -61,6 +73,9 @@ agents/
 
 - Actualizar documentos al registrar cada avance, con un punto de retoma explícito.
 - Una tarea tiene un archivo y un ID estable. Los planes la enlazan; no duplican su estado.
+- La solicitud resume la situación del trabajo; su estado no sustituye los estados de
+  tareas ni el estado de aceptación del plan. Las tablas de los flujos 002, 003 y 004
+  definen esos tres ciclos por separado.
 - Distinguir lo informado por el humano, lo comprobado y lo estimado.
 - El agente no compra, contrata, envía mensajes ni declara ejecución física por planificarla.
 - Guardar y actualizar registros está autorizado cuando el humano pide hacerlo.

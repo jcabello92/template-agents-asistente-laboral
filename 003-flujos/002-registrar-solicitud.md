@@ -24,17 +24,21 @@ Un registro reúne la necesidad y su resultado esperado, no una solución invent
 | Estado | Significado | Transiciones permitidas |
 |---|---|---|
 | `pendiente` | Registrada, falta revisar o aclarar | `por-aclarar`, `lista-para-planificar`, `cancelada` |
-| `por-aclarar` | Faltan datos esenciales | `pendiente`, `lista-para-planificar`, `cancelada` |
+| `por-aclarar` | Faltan datos esenciales | `pendiente`, `lista-para-planificar`, `planificada`, `en-curso`, `en-espera`, `bloqueada`, `por-verificar`, `cancelada` |
 | `lista-para-planificar` | Objetivo y restricciones suficientes | `por-aclarar`, `planificada`, `cancelada` |
-| `planificada` | Tiene plan propuesto y tareas | `por-aclarar`, `en-curso`, `en-espera`, `bloqueada`, `por-verificar`, `cancelada` |
+| `planificada` | Tiene plan y tareas, sin ejecución ni acciones habilitadas de plan aceptado | `por-aclarar`, `en-curso`, `en-espera`, `bloqueada`, `por-verificar`, `cancelada` |
 | `en-curso` | Hay ejecución iniciada o acciones ejecutables de un plan aceptado | `por-aclarar`, `planificada`, `en-espera`, `bloqueada`, `por-verificar`, `cancelada` |
 | `en-espera` | Solo restan esperas con condición y seguimiento | `por-aclarar`, `en-curso`, `planificada`, `bloqueada`, `por-verificar`, `cancelada` |
 | `bloqueada` | No se puede avanzar sin resolver un impedimento | `por-aclarar`, `en-curso`, `planificada`, `en-espera`, `por-verificar`, `cancelada` |
-| `por-verificar` | Tareas terminadas, falta comprobar el resultado | `en-curso`, `planificada`, `cerrada`, `cancelada` |
+| `por-verificar` | Tareas resueltas, falta verificar o aceptar el resultado | `por-aclarar`, `en-curso`, `planificada`, `en-espera`, `bloqueada`, `cerrada`, `cancelada` |
 | `cerrada` | Resultado verificado y aceptado | `lista-para-planificar` al reabrir con motivo |
 | `cancelada` | Se abandona con motivo registrado | `lista-para-planificar` al reabrir con motivo |
 
 Los flujos 003, 004 y 006 usan esta tabla; no definen estados alternativos.
+Desde `por-aclarar`, una solicitud sin plan vuelve a revisión o queda lista para
+planificar. Si ya tiene plan, al resolver la duda se recupera su situación real según
+004, conservando tareas e historial. Una solicitud no pierde su plan por quedar
+temporalmente `por-aclarar`.
 
 ## Pasos
 

@@ -30,20 +30,21 @@ operativo vive en la solicitud y en las tareas, no se duplica aquí. -->
 
 - Fecha y motivo: <fecha real y motivo>
 - Estrategia y orden: <secuencia y paralelismos, sin duplicar estados de tareas>
-- Aceptación del plan: <pendiente o persona, fuente y fecha>
+- Aceptación de esta revisión: <pendiente o persona, fuente y fecha>
 - Decisiones y supuestos pendientes: <enlaces o Ninguno>
 
 | Orden sugerido | Tarea | Motivo del orden o paralelismo |
 |---|---|---|
 | 1 | <enlace a tarea> | <motivo> |
 
-<!-- En replanificación agregar otra revisión y conservar las anteriores. -->
+<!-- En replanificación agregar otra revisión y conservar las anteriores, incluidas
+sus aceptaciones, criterios y evidencias. Cada tarea identifica su revisión aplicable. -->
 
 ## Criterios de aceptación
 
-| Criterio derivado del resultado esperado | Evidencia | Resultado de verificación |
-|---|---|---|
-| <criterio> | <enlace o Pendiente> | <pendiente, cumple o no cumple; reportado o comprobado> |
+| Revisión aplicable | Criterio derivado del resultado esperado | Evidencia | Resultado de verificación |
+|---|---|---|---|
+| 1 | <criterio> | <enlace o Pendiente> | <pendiente, cumple o no cumple; reportado o comprobado> |
 
 ## Registro de avances y decisiones
 

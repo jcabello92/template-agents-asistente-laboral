@@ -60,11 +60,22 @@ o tags requiere su autorización, que puede estar incluida en el pedido original
    por ejemplo `CLAUDE.md` o `GEMINI.md`. Si ya existen, conservar sus instrucciones
    y resolver contradicciones antes de modificar sus reglas.
 6. Abrir la sesión en la raíz del espacio y pedir: «Configura mi contexto laboral».
-   El flujo 001 recopila funciones y límites; no inventa los datos faltantes.
+   El flujo 001 recopila funciones y límites; no inventa los datos faltantes. También
+   se puede dejar el contexto `Por definir` y completarlo después. Instalar el marco
+   no exige ingresar datos particulares.
+7. Revisar y commitear la instalación en el repositorio del espacio como
+   `chore(marco): instala el marco v0.1.0`. Incluir `.gitmodules`, el puntero del
+   submódulo, el esqueleto copiado y los archivos de entrada que se hayan creado.
+   No hacer push salvo que esté autorizado en el pedido.
 
 Para actualizar una instalación, revisar las notas del CHANGELOG, actualizar solo
 `agents/marco/` y aplicar las migraciones indicadas. Si se instaló por copia, reemplazar
 solo esa copia del marco. Con submódulo, fijar una revisión o tag concreto.
+Los cambios posteriores a la versión publicada quedan en `Sin publicar` hasta la
+siguiente publicación; VERSION continúa indicando la última versión publicada.
+
+Los enlaces del esqueleto `005-proyecto-inicial/` están preparados para su ubicación
+en `agents/proyecto/`. Sus referencias al marco se resuelven en el espacio instalado.
 
 ## Uso individual y de equipo
 

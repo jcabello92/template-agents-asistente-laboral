@@ -35,8 +35,10 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
    dejar la solicitud `por-aclarar`. Si se puede obtener mediante una acción concreta,
    incluirla como tarea y condicionar las tareas posteriores a su resultado.
 2. Buscar bitácora y tareas existentes antes de crear. En replanificación, conservar IDs,
-   avances, historial y evidencias; registrar motivo y nueva revisión del plan.
-3. Desglosar por resultados verificables. Cada tarea especifica tipo (`accion`, `compra`,
+   avances, historial, criterios y evidencias de revisiones anteriores; registrar motivo
+   y nueva revisión del plan. Cada tarea indica la revisión que la define o modifica;
+   una tarea sin cambios conserva su revisión aplicable.
+3. Desglosar por resultados verificables. Cada tarea especifica `clase` (`accion`, `compra`,
    `externo`, `aprobacion`), responsable, dependencias, criterio de término, insumos,
    fecha objetivo y condición de seguimiento cuando proceda.
 4. Separar definición de especificaciones, autorización, compra, recepción y verificación
@@ -51,11 +53,14 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
 7. Registrar en la bitácora criterios de aceptación, enlaces a tareas y decisiones del
    plan. Enlazar bitácora y tareas con su solicitud en ambos sentidos. Dejar plan
    `propuesta` y solicitud `planificada` si es la primera planificación. En revisión,
-   conservar el estado operativo real de la solicitud y señalar que el plan revisado
-   está pendiente de aceptación.
+   recalcular la situación real de la solicitud según 004 y señalar que el plan revisado
+   está pendiente de aceptación. Si venía de `por-aclarar`, resolver primero las preguntas
+   esenciales; no conservar ese estado cuando ya desapareció la causa.
 8. Presentar el plan, las acciones ejecutables, compras o encargos previstos y dudas.
    Registrar aceptación si el humano ya la dio. Aceptar el plan no ejecuta tareas,
    no aprueba gastos ni confirma compromisos de terceros.
+   Después de registrar aceptación, aplicar el resumen operativo de 004 para alinear
+   el estado de la solicitud, sin marcar tareas iniciadas.
 
 ## Excepciones y retoma
 
@@ -64,6 +69,10 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
 - Si el plan se interrumpe, el punto de retoma indica tareas ya creadas y enlaces faltantes.
   Reconciliar antes de crear nuevos registros.
 - Reabrir una solicitud cerrada usa 006 antes de planificar trabajo adicional.
+- Una revisión propuesta no borra una aceptación anterior: conservar qué revisión fue
+  aceptada. No recomendar ejecutar tareas nuevas o modificadas hasta aceptar esa revisión;
+  las tareas sin cambios de la revisión ya aceptada pueden continuar si siguen habilitadas.
+  Los avances reales informados se registran aunque la revisión siga pendiente.
 
 ## Salida
 

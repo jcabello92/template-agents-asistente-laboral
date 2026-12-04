@@ -16,6 +16,7 @@ Este archivo es la fuente única del estado de la tarea. -->
 
 - Solicitud: <enlace relativo obligatorio>
 - Plan: <enlace relativo obligatorio>
+- Revisión del plan aplicable: <número; conservar la anterior en historial si cambia>
 - Responsable de ejecutar: <persona o Por definir>
 - Responsable de seguimiento: <persona o Por definir>
 - Participación de terceros: <proveedor, área o No aplica>
@@ -34,7 +35,7 @@ Este archivo es la fuente única del estado de la tarea. -->
 - Disponibilidad confirmada: <fuente y fecha o Sin confirmar>
 - Costo y fuente: <valor, moneda, fecha; estimado o cotizado; o Por definir>
 - Entregable esperado: <qué debe recibirse o No aplica>
-- Estado de autorización o compromiso: <referencia al hecho confirmado o No autorizado>
+- Estado de autorización o compromiso: <referencia al hecho confirmado, Por definir o No aplica>
 
 ## Fechas y seguimiento
 

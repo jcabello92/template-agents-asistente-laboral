@@ -9,7 +9,8 @@ version: 1.0
 
 - Carpetas numeradas y archivos `<NNN>-<tema>.md`, minúsculas, sin tildes ni espacios.
   El ID coincide con el prefijo y `nombre` con el tema. Excepciones: archivos de entrada,
-  VERSION, archivos de configuración e índices `000-indice.md`.
+  VERSION, archivos de configuración e índices `000-indice.md`. Las plantillas usan
+  `XXX-<tipo>.md`; las extensiones usan `EXT-NNN-<tema>.md`, según la regla 004.
 - El correlativo es independiente por carpeta. Usar el mayor ID más uno; no reutilizar
   ni renombrar registros existentes. En trabajo compartido, releer antes de crear y
   resolver una colisión de ID antes de guardar.
@@ -17,6 +18,7 @@ version: 1.0
   obtener otro timestamp. Su ID coincide con ese timestamp.
 - Solicitud: fuente de objetivo, alcance, prioridad acordada y plazo comprometido.
 - Tarea: fuente única de estado, responsable, dependencias, fechas y avance de esa tarea.
+  Su plazo corresponde a esa acción; no reemplaza el compromiso global de la solicitud.
 - Bitácora: fuente del plan, sus revisiones, decisiones de planificación y punto de retoma.
   Enlaza tareas; no mantiene otra lista de estados que pueda quedar desactualizada.
 - Un ID de tarea se referencia como `tarea-003` y el de solicitud como `solicitud-001`,
@@ -26,3 +28,6 @@ version: 1.0
   pendiente y completarla al retomar; no asumir que los archivos cambian atómicamente.
 - En documentos internos las rutas textuales parten de `agents/`; los links son relativos
   al archivo. Las rutas del AGENTS, README y GUIA parten de la raíz del espacio instalado.
+- El esqueleto `005-proyecto-inicial/` se redacta para su ubicación instalada en
+  `proyecto/`. Sus enlaces a `marco/` se validan con esa estructura, aunque no resuelvan
+  directamente dentro del repositorio de la plantilla.
