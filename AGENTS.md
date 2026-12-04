@@ -36,7 +36,7 @@ son relativos al archivo que los contiene.
 |---|---|---|
 | Configurar o actualizar mis funciones, procedimientos o recursos | [001: Configurar contexto](003-flujos/001-configurar-contexto.md) | Analista |
 | Registrar una solicitud o requerimiento nuevo | [002: Registrar solicitud](003-flujos/002-registrar-solicitud.md) | Analista |
-| Desglosar una solicitud o rehacer su plan | [003: Planificar trabajo](003-flujos/003-planificar-trabajo.md) | Planificador |
+| Desglosar una solicitud, rehacer su plan o descartar una revisión propuesta | [003: Planificar trabajo](003-flujos/003-planificar-trabajo.md) | Planificador |
 | Informar un avance, completar una tarea, cambiar un plazo, resolver una decisión o registrar un bloqueo | [004: Actualizar trabajo](003-flujos/004-actualizar-trabajo.md) | Coordinador |
 | Ver pendientes, organizar el día o decidir qué hacer primero | [005: Revisar prioridades](003-flujos/005-revisar-prioridades.md) | Coordinador |
 | Verificar resultados, cerrar, cancelar o reabrir una solicitud | [006: Cerrar solicitud](003-flujos/006-cerrar-solicitud.md) | Verificador |

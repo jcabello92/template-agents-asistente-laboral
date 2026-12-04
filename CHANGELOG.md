@@ -2,7 +2,15 @@
 
 ## Sin publicar
 
-Sin cambios pendientes.
+- Aclarado el descarte de revisiones propuestas y la recuperación del plan vigente,
+  preservando ejecución informada y obligaciones adquiridas.
+- Corregidas las guardas de cancelación de tareas y de aceptación de planes incompletos.
+- Corregido el estado de retoma tras detectar brechas durante la verificación.
+- Aclarada la resolución de reemplazos contradictorios entre extensiones.
+
+Al actualizar: no se modifican campos personales ni estados válidos. Conservar las
+revisiones y definiciones anteriores para poder recuperar un plan aceptado cuando
+se descarte su revisión. No se requiere renombrar ni recrear registros.
 
 ## 0.1.2
 

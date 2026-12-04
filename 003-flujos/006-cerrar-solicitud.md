@@ -85,4 +85,6 @@ y pasar a 003. No reiniciar automáticamente las tareas completadas ni cancelada
 Si el objetivo cambió sustancialmente, proponer una nueva solicitud enlazada.
 
 Si se interrumpe la verificación, registrar en la bitácora criterios revisados, brechas
-y próximo paso. Sin aceptación, el resultado permanece `por-verificar`.
+y próximo paso. Solo un resultado ya comprobado y pendiente de aceptación permanece
+`por-verificar`. Si se detectaron brechas o trabajo pendiente, conservar el estado
+recalculado mediante 004; una interrupción no debe devolverlo a `por-verificar`.

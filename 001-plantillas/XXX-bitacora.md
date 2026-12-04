@@ -15,6 +15,7 @@ operativo vive en la solicitud y en las tareas, no se duplica aquí. -->
 ## Origen
 
 - Solicitud: <enlace relativo obligatorio>
+- Revisión vigente o propuesta actual: <número de revisión y enlace a su sección>
 - Contexto y procedimientos utilizados: <enlaces>
 
 ## Punto de retoma
@@ -30,7 +31,7 @@ operativo vive en la solicitud y en las tareas, no se duplica aquí. -->
 
 - Fecha y motivo: <fecha real y motivo>
 - Estrategia y orden: <secuencia y paralelismos, sin duplicar estados de tareas>
-- Aceptación de esta revisión: <pendiente o persona, fuente y fecha>
+- Aceptación de esta revisión: <pendiente, aceptada o descartada; persona, fuente y fecha si se resolvió>
 - Decisiones y supuestos pendientes: <enlaces o Ninguno>
 
 | Orden sugerido | Tarea | Motivo del orden o paralelismo |

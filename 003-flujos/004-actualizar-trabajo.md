@@ -17,8 +17,9 @@ no interpreta el avance informado como autorización de otras acciones.
 ## Entradas y registros
 
 Leer mensaje, solicitud y, cuando existan, tarea, bitácora, decisiones y dependientes
-afectados. Actualizar cada fuente de verdad según la regla 002. Para un cambio de alcance o tareas nuevas que
-alteren el plan, registrar el hecho y pasar a [003](003-planificar-trabajo.md).
+afectados. Actualizar cada fuente de verdad según la regla 002. Para un cambio de
+alcance o tareas nuevas que alteren el plan, registrar el hecho y pasar a
+[003](003-planificar-trabajo.md).
 Si todavía no hay plan, actualizar solo la solicitud y su siguiente paso; no crear
 una tarea o bitácora ficticia para guardar una respuesta o cambiar una prioridad.
 
@@ -53,6 +54,10 @@ el nuevo, la fuente y el motivo. No eliminar el historial.
    una verificación que no realizó.
    `en-espera` y `bloqueada` exigen motivo y responsable de seguimiento. Si falta fecha
    de seguimiento, dejarla pendiente de definir y señalarlo al humano.
+   Cancelar o reactivar una tarea requiere una indicación humana, directa o incluida
+   en una revisión aceptada. Antes de cancelarla, aplicar las comprobaciones de
+   obligaciones y dependientes de 006 sin cancelar por ello toda la solicitud.
+   Si hay obligaciones activas, conservar su gestión abierta y explicar lo pendiente.
 4. Al aceptar un plan propuesto, registrar su aceptación. Las tareas conservan su estado:
    la aceptación no inicia una pendiente ni libera un bloqueo. Si se reportó un avance
    real antes de aceptar el plan, registrar el hecho sin inventar una aprobación y
@@ -73,8 +78,8 @@ el nuevo, la fuente y el motivo. No eliminar el historial.
    transiciones de 002. No confundir la aceptación del plan con el avance de una tarea.
 7. Registrar resumen del avance y actualizar el siguiente paso de la solicitud y,
    si existe, el punto de retoma de la bitácora con el siguiente paso concreto y sus
-   impedimentos. Registrar reconciliaciones pendientes
-   si no se logró actualizar todos los archivos.
+   impedimentos. Registrar reconciliaciones pendientes si no se logró actualizar
+   todos los archivos.
 8. Informar cambios guardados, tareas liberadas y siguiente acción. No cerrar la
    solicitud automáticamente: proponer [006](006-cerrar-solicitud.md).
 
@@ -89,7 +94,9 @@ Aplicar estos criterios en orden para solicitudes abiertas:
    organizarlo y documentar las tareas, sin simular ejecución o aceptación previa.
 3. Con un plan y al menos una tarea, y todas completadas o canceladas sin brechas de
    alcance, `por-verificar`. Un plan vacío o incompleto no cumple esta condición:
-   completar la planificación con 003 y conservar el estado previo mientras tanto.
+   completar la planificación con 003. No promoverla a `por-verificar` por una lista
+   vacía; si ya estaba allí y se descubre una brecha, volver a `planificada` o
+   `por-aclarar` según falte desglose o una definición esencial, con motivo registrado.
    Si todas se cancelaron y se abandonó el objetivo, corresponde cancelar con 006.
    Si quedan brechas pese a que todas figuran resueltas, usar 003 para registrar el
    trabajo faltante antes de recalcular; no dar el objetivo por logrado.

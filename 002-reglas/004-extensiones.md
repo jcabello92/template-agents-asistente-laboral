@@ -17,4 +17,8 @@ los ajustes particulares van en `proyecto/006-extensiones/`.
   desde `101-<tipo>`. La plantilla de extensión sirve para documentar el contenido.
 - Una extensión declarada prevalece sobre el elemento que reemplaza, dentro del alcance
   autorizado por el humano. Si una contradicción no está declarada, aclararla.
+- Si dos extensiones intentan reemplazar el mismo elemento sin una precedencia
+  acordada, señalar el conflicto antes de aplicar la parte afectada. No elegir por
+  número de archivo ni orden de lectura. Los enlaces al elemento base se interpretan
+  conforme al reemplazo registrado en el índice.
 - Las funciones y recursos normales son contexto, no extensiones: no necesitan cambiar reglas.

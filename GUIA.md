@@ -30,6 +30,9 @@ con especificaciones o cantidades desconocidas tendrán una tarea previa para de
 Un plan propuesto no equivale a autorización de gasto ni a una compra realizada.
 Puedes aceptar el plan para habilitar sus acciones. Esto no marca ninguna tarea como
 iniciada. Al replanificar se conservan las revisiones y aceptaciones anteriores.
+Si descartas una propuesta de revisión, el agente conserva su historial y recupera
+el plan aceptado anterior cuando siga siendo viable. Los avances reales y obligaciones
+adquiridas se mantienen registrados; descartar el plan no cancela la solicitud.
 
 ## Actualizar tareas
 

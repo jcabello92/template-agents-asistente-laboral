@@ -28,6 +28,12 @@ La bitácora tiene `propuesta`, `aceptada` o `cerrada` como estado del plan:
 `propuesta → aceptada` por indicación humana o autorización explícita en el pedido;
 `aceptada → propuesta` al cambiar materialmente el plan; cualquiera puede pasar a
 `cerrada` al cerrar o cancelar la solicitud; al reabrir vuelve a `propuesta`.
+Si el humano descarta una revisión propuesta, conservarla como descartada en el
+historial, sin agregar un estado al encabezado. Si había una revisión aceptada,
+restablecerla como vigente y dejar el plan `aceptada`; si no, mantener `propuesta`
+y señalar que se necesita otra propuesta. Descartar un plan no cancela la solicitud.
+Actualizar en la bitácora la referencia a la revisión vigente o propuesta actual;
+la revisión con el número más alto no se presume vigente si fue descartada.
 Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros flujos.
 
 ## Pasos
@@ -67,6 +73,10 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
    está pendiente de aceptación. Si venía de `por-aclarar`, resolver primero las preguntas
    esenciales; no conservar ese estado cuando ya desapareció la causa.
 8. Presentar el plan, las acciones ejecutables, compras o encargos previstos y dudas.
+   Antes de presentarlo como completo o registrar su aceptación, comprobar cobertura
+   del resultado, tareas enlazadas, responsables pendientes explícitos y dependencias
+   existentes sin ciclos. Si se interrumpió su construcción, completar esa revisión
+   antes de habilitar acciones nuevas.
    Registrar aceptación si el humano ya la dio. Aceptar el plan no ejecuta tareas,
    no aprueba gastos ni confirma compromisos de terceros.
    Después de registrar aceptación, aplicar el resumen operativo de 004 para alinear
@@ -83,6 +93,12 @@ Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros f
   Reconciliar antes de crear nuevos registros.
 - Si la revisión se interrumpe o queda sin aceptar, identificar los cambios propuestos
   y las definiciones anteriores conservadas; no presentar las propuestas como hechos.
+- Al descartar una revisión, restaurar la definición vigente de las tareas modificadas
+  desde su historial. Conservar los avances reales informados entretanto y revisarlos
+  contra el criterio vigente. Las tareas nuevas exclusivas de la propuesta descartada
+  se cancelan con el motivo indicado por el humano, salvo obligaciones que deban
+  mantenerse según 006. Si esas obligaciones impiden volver al plan anterior, mantener
+  `propuesta` y replantear; no declarar vigente un plan que ya no cubre el trabajo real.
 - Una revisión propuesta no borra una aceptación anterior: conservar qué revisión fue
   aceptada. No recomendar ejecutar tareas nuevas o modificadas hasta aceptar esa revisión;
   las tareas sin cambios de la revisión ya aceptada pueden continuar si siguen habilitadas.
