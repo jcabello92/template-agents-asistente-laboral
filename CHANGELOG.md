@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+Sin cambios pendientes.
+
+## 0.1.1
+
 - Corregidas las excepciones de nombres para plantillas y extensiones y la interpretación
   de rutas entre el repositorio del marco y un espacio instalado.
 - Alineados estados de solicitudes, tareas y aceptación de revisiones del plan;

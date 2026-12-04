@@ -20,7 +20,8 @@ se guardan en otro repositorio: el **espacio laboral** de una persona o equipo.
 Esta carpeta es un repositorio Git propio, independiente del marco de desarrollo.
 El repositorio oficial es
 [template-agents-asistente-laboral](https://github.com/jcabello92/template-agents-asistente-laboral).
-La versión inicial es `0.1.0`, identificada por el tag anotado `v0.1.0`.
+La versión vigente es `0.1.1`, identificada por el tag anotado `v0.1.1`.
+La versión inicial fue `0.1.0`.
 Las versiones posteriores se publican por indicación del humano siguiendo la regla
 de commits y versionado.
 
@@ -41,11 +42,11 @@ o tags requiere su autorización, que puede estar incluida en el pedido original
 1. Crear o elegir una carpeta independiente para los datos de la persona o equipo.
 2. Si no tiene repositorio Git, inicializarlo cuando el humano pida la instalación.
 3. Incorporar este marco como submódulo en `agents/marco/` y fijar una versión publicada.
-   Para instalar la versión inicial, ejecutar desde la raíz del espacio laboral:
+   Para instalar la versión vigente, ejecutar desde la raíz del espacio laboral:
 
    ```bash
    git submodule add https://github.com/jcabello92/template-agents-asistente-laboral.git agents/marco
-   git -C agents/marco checkout v0.1.0
+   git -C agents/marco checkout v0.1.1
    ```
 
    También se puede usar una copia local del marco para evaluarlo, conservando la
@@ -64,7 +65,7 @@ o tags requiere su autorización, que puede estar incluida en el pedido original
    se puede dejar el contexto `Por definir` y completarlo después. Instalar el marco
    no exige ingresar datos particulares.
 7. Revisar y commitear la instalación en el repositorio del espacio como
-   `chore(marco): instala el marco v0.1.0`. Incluir `.gitmodules`, el puntero del
+   `chore(marco): instala el marco v0.1.1`. Incluir `.gitmodules`, el puntero del
    submódulo, el esqueleto copiado y los archivos de entrada que se hayan creado.
    No hacer push salvo que esté autorizado en el pedido.
 
