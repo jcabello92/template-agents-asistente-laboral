@@ -1,0 +1,71 @@
+---
+tipo: flujo
+id: 003
+nombre: planificar-trabajo
+version: 1.0
+---
+
+# Planificar o replanificar trabajo
+
+## Propósito y disparador
+
+Convertir una solicitud lista en acciones concretas, o revisar un plan cuando cambian
+sus condiciones. Perfil: [planificador](../004-perfiles/002-planificador.md).
+La ejecución queda a cargo de las personas asignadas.
+
+## Entradas y registros
+
+Leer solicitud, contexto, decisiones pertinentes y tareas existentes. Crear o actualizar
+una [bitácora](../001-plantillas/XXX-bitacora.md) en `proyecto/004-bitacoras/` y
+[tareas](../001-plantillas/XXX-tarea.md) en `proyecto/005-tareas/`.
+Mantener una bitácora por solicitud; replanificar en ella conservando revisiones.
+
+## Estados y controles
+
+Solicitud según [002](002-registrar-solicitud.md), tarea según [004](004-actualizar-trabajo.md).
+La bitácora tiene `propuesta`, `aceptada` o `cerrada` como estado del plan:
+`propuesta → aceptada` por indicación humana o autorización explícita en el pedido;
+`aceptada → propuesta` al cambiar materialmente el plan; cualquiera puede pasar a
+`cerrada` al cerrar o cancelar la solicitud; al reabrir vuelve a `propuesta`.
+Su encabezado usa `flujo: 003`, que identifica su origen, no impide usar otros flujos.
+
+## Pasos
+
+1. Comprobar que hay objetivo y restricciones suficientes. Si falta información esencial,
+   dejar la solicitud `por-aclarar`. Si se puede obtener mediante una acción concreta,
+   incluirla como tarea y condicionar las tareas posteriores a su resultado.
+2. Buscar bitácora y tareas existentes antes de crear. En replanificación, conservar IDs,
+   avances, historial y evidencias; registrar motivo y nueva revisión del plan.
+3. Desglosar por resultados verificables. Cada tarea especifica tipo (`accion`, `compra`,
+   `externo`, `aprobacion`), responsable, dependencias, criterio de término, insumos,
+   fecha objetivo y condición de seguimiento cuando proceda.
+4. Separar definición de especificaciones, autorización, compra, recepción y verificación
+   si son pasos distintos. En encargos externos, incluir preparación del pedido,
+   envío por el humano, seguimiento y recepción del entregable cuando corresponda.
+5. Enlazar dependencias con tareas concretas. Comprobar que existen, que no hay ciclos
+   y que un paso cancelado no se interpreta como requisito cumplido. Marcar como
+   `bloqueada` la tarea pendiente de un prerrequisito no cumplido, indicando cuál.
+6. Ordenar acciones y paralelismos según dependencias, impacto, capacidad y tiempos
+   conocidos. Las estimaciones se etiquetan como tales. Comparar compromisos de otras
+   solicitudes con 005 cuando compitan por recursos o fechas.
+7. Registrar en la bitácora criterios de aceptación, enlaces a tareas y decisiones del
+   plan. Enlazar bitácora y tareas con su solicitud en ambos sentidos. Dejar plan
+   `propuesta` y solicitud `planificada` si es la primera planificación. En revisión,
+   conservar el estado operativo real de la solicitud y señalar que el plan revisado
+   está pendiente de aceptación.
+8. Presentar el plan, las acciones ejecutables, compras o encargos previstos y dudas.
+   Registrar aceptación si el humano ya la dio. Aceptar el plan no ejecuta tareas,
+   no aprueba gastos ni confirma compromisos de terceros.
+
+## Excepciones y retoma
+
+- Si una tarea dejó de ser necesaria, cancelarla con motivo y revisar sus dependientes.
+- Si cambia un compromiso, pedir la decisión pertinente; no ajustar fechas silenciosamente.
+- Si el plan se interrumpe, el punto de retoma indica tareas ya creadas y enlaces faltantes.
+  Reconciliar antes de crear nuevos registros.
+- Reabrir una solicitud cerrada usa 006 antes de planificar trabajo adicional.
+
+## Salida
+
+Solicitud con plan enlazado y tareas individuales coherentes. El seguimiento usa
+[004](004-actualizar-trabajo.md); el orden global usa [005](005-revisar-prioridades.md).

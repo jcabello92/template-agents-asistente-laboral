@@ -1,0 +1,7 @@
+# Datos privados y archivos locales: no pertenecen al marco compartido.
+.env
+.env.*
+!.env.example
+/agents/proyecto/
+/proyecto/
+*.tmp
