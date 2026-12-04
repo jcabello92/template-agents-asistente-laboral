@@ -8,7 +8,7 @@ prioridad: sin-definir
 
 # Solicitud <NNN>: <Título>
 
-<!-- Copiar a proyecto/003-solicitudes/NNN-tema.md. Reemplazar marcadores;
+<!-- Copiar a miembro/003-solicitudes/NNN-tema.md. Reemplazar marcadores;
 usar Por definir para desconocidos y No aplica cuando corresponda.
 Estados y transiciones: marco/003-flujos/002-registrar-solicitud.md. -->
 

@@ -6,7 +6,7 @@ nombre: <tema>
 
 # Contexto: <Tema>
 
-<!-- Copiar a proyecto/001-contexto/NNN-tema.md para agregar un tema.
+<!-- Copiar a miembro/001-contexto/NNN-tema.md para agregar un tema.
 Lo que no se sabe queda Por definir. No completar con supuestos. -->
 
 ## Información laboral

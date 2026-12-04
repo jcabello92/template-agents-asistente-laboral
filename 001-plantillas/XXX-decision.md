@@ -7,7 +7,7 @@ estado: propuesta
 
 # Decisión <NNN>: <Tema>
 
-<!-- Copiar a proyecto/002-decisiones/NNN-tema.md. Estados: propuesta → aceptada
+<!-- Copiar a miembro/002-decisiones/NNN-tema.md. Estados: propuesta → aceptada
 o rechazada por quien tiene la atribución; aceptada → sustituida con enlace
 a la decisión nueva. Registrar cada cambio, conservando su justificación. -->
 

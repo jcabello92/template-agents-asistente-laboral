@@ -7,7 +7,7 @@ extension: agrega
 
 # Extensión: <Tema>
 
-<!-- Guardar en proyecto/006-extensiones/<categoría>/EXT-NNN-tema.md.
+<!-- Guardar en miembro/006-extensiones/<categoría>/EXT-NNN-tema.md.
 Si reemplaza, usar extension: reemplaza y añadir reemplaza: marco/ruta/archivo.md.
 Registrar en el índice. Para reglas, perfiles, flujos o plantillas usar su tipo. -->
 

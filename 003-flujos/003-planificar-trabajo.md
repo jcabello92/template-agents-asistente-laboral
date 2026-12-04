@@ -16,8 +16,8 @@ La ejecución queda a cargo de las personas asignadas.
 ## Entradas y registros
 
 Leer solicitud, contexto, decisiones pertinentes y tareas existentes. Crear o actualizar
-una [bitácora](../001-plantillas/XXX-bitacora.md) en `proyecto/004-bitacoras/` y
-[tareas](../001-plantillas/XXX-tarea.md) en `proyecto/005-tareas/`.
+una [bitácora](../001-plantillas/XXX-bitacora.md) en `miembro/004-bitacoras/` y
+[tareas](../001-plantillas/XXX-tarea.md) en `miembro/005-tareas/`.
 Mantener una bitácora por solicitud; replanificar en ella conservando revisiones.
 Una solicitud `cerrada` o `cancelada` se reabre mediante 006 antes de modificar su plan.
 

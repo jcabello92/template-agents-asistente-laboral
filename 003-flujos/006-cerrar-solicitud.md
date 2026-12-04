@@ -18,7 +18,7 @@ o decide cancelar; el agente revisa y conserva trazabilidad.
 Leer solicitud, bitácora si existe, tareas y evidencias. Usar los estados de
 [002](002-registrar-solicitud.md), [003](003-planificar-trabajo.md) y
 [004](004-actualizar-trabajo.md). Actualizar esos registros; registrar decisiones
-relevantes en `proyecto/002-decisiones/` con su [plantilla](../001-plantillas/XXX-decision.md).
+relevantes en `miembro/002-decisiones/` con su [plantilla](../001-plantillas/XXX-decision.md).
 
 ## Verificar y cerrar
 

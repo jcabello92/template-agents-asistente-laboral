@@ -8,7 +8,7 @@ estado: propuesta
 
 # Bitácora: <Tema>
 
-<!-- Copiar a proyecto/004-bitacoras/YYYYMMDD-HHmmss-tema.md con timestamp UTC
+<!-- Copiar a miembro/004-bitacoras/YYYYMMDD-HHmmss-tema.md con timestamp UTC
 real. Estado del plan: propuesta, aceptada, cerrada (flujo 003). El estado
 operativo vive en la solicitud y en las tareas, no se duplica aquí. -->
 

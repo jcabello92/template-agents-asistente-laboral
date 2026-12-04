@@ -8,7 +8,7 @@ clase: <accion|compra|externo|aprobacion>
 
 # Tarea <NNN>: <Acción concreta>
 
-<!-- Copiar a proyecto/005-tareas/NNN-tema.md. Estados y transiciones:
+<!-- Copiar a miembro/005-tareas/NNN-tema.md. Estados y transiciones:
 marco/003-flujos/004-actualizar-trabajo.md. El campo clase tiene un solo valor.
 Este archivo es la fuente única del estado de la tarea. -->
 

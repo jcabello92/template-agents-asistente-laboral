@@ -15,7 +15,7 @@ El humano aporta la información; el agente la organiza.
 
 ## Entradas y registros
 
-Leer `proyecto/001-contexto/000-indice.md` y sus documentos. Usar la
+Leer `miembro/001-contexto/000-indice.md` y sus documentos. Usar la
 [plantilla de contexto](../001-plantillas/XXX-contexto.md) para temas nuevos.
 Modificar contexto e índice; no guardar datos particulares en el marco.
 

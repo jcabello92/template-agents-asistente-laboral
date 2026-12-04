@@ -8,7 +8,7 @@ Se puede usar con cualquier agente que pueda leer y escribir estos archivos.
 
 Este archivo está en la raíz del repositorio de la plantilla y se instala después
 en `agents/marco/`. Si la sesión mantiene este repositorio, leer las reglas de
-`002-reglas/` y los documentos afectados desde esta raíz. No buscar un `agents/proyecto/`
+`002-reglas/` y los documentos afectados desde esta raíz. No buscar un `agents/miembro/`
 inexistente ni configurar aquí las funciones de una persona. Los cambios del marco
 se guardan y commitean en este repositorio, con su CHANGELOG.
 
@@ -16,11 +16,16 @@ El inicio de sesión, mapa y casos de uso siguientes corresponden al **espacio l
 instalado**. Si se está instalando y aún faltan sus carpetas, seguir el README antes
 de usar esos flujos. La información particular puede permanecer `Por definir`.
 
+El espacio del miembro acompaña su trabajo de forma continua. No se crea otro por
+sesión, agente, solicitud o año. Los registros guardados permiten retomar desde otra
+sesión o herramienta con acceso a la misma copia actualizada; el historial del chat
+no sustituye los archivos. Cambiar de año no cancela pendientes ni reinicia IDs.
+
 ## Al iniciar cada sesión
 
 1. Leer las reglas de `agents/marco/002-reglas/`.
-2. Leer `agents/proyecto/006-extensiones/000-indice.md` y las extensiones aplicables.
-3. Leer `agents/proyecto/001-contexto/000-indice.md` y el contexto relacionado con el pedido.
+2. Leer `agents/miembro/006-extensiones/000-indice.md` y las extensiones aplicables.
+3. Leer `agents/miembro/001-contexto/000-indice.md` y el contexto relacionado con el pedido.
 4. Identificar el caso de uso en la tabla siguiente y leer su flujo y perfil.
 5. Para retomar o consultar pendientes, leer los encabezados de solicitudes y tareas,
    y el punto de retoma de las bitácoras activas. Presentar próximos pasos concretos.
@@ -59,8 +64,8 @@ agents/
     002-reglas/
     003-flujos/
     004-perfiles/
-    005-proyecto-inicial/        Esqueleto que se copia una vez a proyecto/.
-  proyecto/                     Datos propios de la persona o equipo.
+    005-miembro-inicial/        Esqueleto que se copia una vez a miembro/.
+  miembro/                     Contexto y trabajo continuo del miembro del equipo.
     001-contexto/               Funciones, procedimientos, recursos y coordinación.
     002-decisiones/
     003-solicitudes/

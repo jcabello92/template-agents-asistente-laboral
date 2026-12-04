@@ -14,6 +14,10 @@ version: 1.0
 - El correlativo es independiente por carpeta. Usar el mayor ID más uno; no reutilizar
   ni renombrar registros existentes. En trabajo compartido, releer antes de crear y
   resolver una colisión de ID antes de guardar.
+- Una migración de estructura expresamente autorizada puede cambiar carpetas, con
+  referencias actualizadas y notas de migración en una versión incompatible. Debe
+  conservar los IDs de los registros y su historial; no renombrar por una preferencia
+  de una sesión ni alterar el contenido de versiones ya publicadas.
 - Bitácoras: `<YYYYMMDD-HHmmss>-<tema>.md`, timestamp UTC real y único; si ya existe,
   obtener otro timestamp. Comprobar el prefijo en todas las bitácoras, aunque el tema
   sea distinto, para no repetir IDs. Su ID coincide con ese timestamp.
@@ -31,6 +35,6 @@ version: 1.0
   pendiente y completarla al retomar; no asumir que los archivos cambian atómicamente.
 - En documentos internos las rutas textuales parten de `agents/`; los links son relativos
   al archivo. Las rutas del AGENTS, README y GUIA parten de la raíz del espacio instalado.
-- El esqueleto `005-proyecto-inicial/` se redacta para su ubicación instalada en
-  `proyecto/`. Sus enlaces a `marco/` se validan con esa estructura, aunque no resuelvan
+- El esqueleto `005-miembro-inicial/` se redacta para su ubicación instalada en
+  `miembro/`. Sus enlaces a `marco/` se validan con esa estructura, aunque no resuelvan
   directamente dentro del repositorio de la plantilla.

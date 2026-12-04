@@ -16,7 +16,7 @@ existente usa [004](004-actualizar-trabajo.md).
 ## Entradas y registros
 
 Leer el pedido, el contexto pertinente y solicitudes similares. Crear en
-`proyecto/003-solicitudes/` con la [plantilla de solicitud](../001-plantillas/XXX-solicitud.md).
+`miembro/003-solicitudes/` con la [plantilla de solicitud](../001-plantillas/XXX-solicitud.md).
 Un registro reúne la necesidad y su resultado esperado, no una solución inventada.
 
 ## Estados de solicitud — fuente de verdad

@@ -8,7 +8,7 @@ version: 1.0
 # Extensiones del contexto laboral
 
 El marco se modifica en su repositorio propio. Durante su uso en un espacio laboral,
-los ajustes particulares van en `proyecto/006-extensiones/`.
+los ajustes particulares van en `miembro/006-extensiones/`.
 
 - Registrar cada extensión en `000-indice.md` con enlace, motivo y elemento reemplazado.
 - Usar ID `EXT-NNN` único en toda la carpeta, archivo `EXT-NNN-tema.md`, con campos

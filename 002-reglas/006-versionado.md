@@ -44,7 +44,7 @@ de la plantilla y a los repositorios de los espacios laborales que la usan.
 | `chore` | Mantenimiento, instalación y publicación de versiones |
 
 En el marco, los alcances habituales son `regla`, `flujo`, `perfil`, `plantilla`,
-`proyecto-inicial`, `readme`, `guia` y `changelog`. La creación inicial puede usar `marco`.
+`miembro-inicial`, `readme`, `guia` y `changelog`. La creación inicial puede usar `marco`.
 
 ## Registro del trabajo laboral
 

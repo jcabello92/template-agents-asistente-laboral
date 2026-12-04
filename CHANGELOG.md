@@ -2,7 +2,15 @@
 
 ## Sin publicar
 
-Sin cambios pendientes.
+- Renombrado el esqueleto `005-proyecto-inicial/` a `005-miembro-inicial/` y la ruta
+  instalada `agents/proyecto/` a `agents/miembro/` en las instrucciones activas.
+- Aclarada la continuidad del trabajo del miembro entre sesiones, agentes y años.
+- Agenda y dashboard registrados como propuestas futuras, sin implementación.
+
+BREAKING CHANGE: las instalaciones que adopten esta versión deben migrar sus datos
+de `agents/proyecto/` a `agents/miembro/` y actualizar las referencias activas. Seguir
+la sección «Migración desde 0.1.x» del README; conservar datos, IDs, estados e historial.
+No copiar el esqueleto sobre un espacio existente ni modificar tags anteriores.
 
 ## 0.1.3
 

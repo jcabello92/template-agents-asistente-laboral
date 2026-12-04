@@ -2,6 +2,9 @@
 .env
 .env.*
 !.env.example
+/agents/miembro/
+/miembro/
+# Conservar la protección de datos de instalaciones con las rutas anteriores.
 /agents/proyecto/
 /proyecto/
 *.tmp

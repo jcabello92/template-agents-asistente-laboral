@@ -1,7 +1,11 @@
 # Guía de uso
 
 Abre el agente en la raíz de tu espacio laboral instalado. Los registros permanecen
-en `agents/proyecto/`, por lo que otra sesión puede retomar el trabajo.
+en `agents/miembro/`, por lo que otra sesión puede retomar el trabajo.
+Este espacio corresponde a tu trabajo continuo: úsalo durante el año y conserva sus
+pendientes al cambiar de sesión o de agente. Para retomar desde otra herramienta,
+abre la misma copia actualizada del repositorio y pide «Revisa mis pendientes y el
+punto de retoma». No necesitas reconstruir el contexto desde conversaciones anteriores.
 
 ## Configurar tu trabajo
 
@@ -10,7 +14,7 @@ en `agents/proyecto/`, por lo que otra sesión puede retomar el trabajo.
 
 Puedes hacerlo por partes. Lo desconocido queda como pendiente de confirmar.
 Puedes dejar esta configuración para más adelante: el marco compartido no contiene tus
-funciones. Se completan en `agents/proyecto/001-contexto/` y el agente pregunta solo por
+funciones. Se completan en `agents/miembro/001-contexto/` y el agente pregunta solo por
 los datos que necesite para el pedido concreto.
 
 ## Ingresar una solicitud

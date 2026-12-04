@@ -72,7 +72,7 @@ el nuevo, la fuente y el motivo. No eliminar el historial.
    Si se reabre un prerrequisito, revisar impacto en dependientes, incluso completados;
    no invalidar evidencia anterior automáticamente. Si una tarea aún abierta no puede
    continuar por ese requisito, registrar el bloqueo y conservar su avance previo.
-   Buscar dependientes en todo `proyecto/005-tareas/`, no solo en la misma solicitud.
+   Buscar dependientes en todo `miembro/005-tareas/`, no solo en la misma solicitud.
    Actualizar también el resumen y el punto de retoma de las solicitudes afectadas.
 6. Recalcular el estado de la solicitud con los criterios del apartado siguiente y las
    transiciones de 002. No confundir la aceptación del plan con el avance de una tarea.
